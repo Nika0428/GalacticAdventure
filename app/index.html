@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Galactic Adventure - Spacefarers </title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/primitive-ui/dist/css/main.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vue@3/dist/vue.global.prod.js"></script>
+    <style>
+        .hovering tr:hover td { color: cyan; background: #123; cursor: pointer; }
+        .succeeded { color: teal }
+        .failed { color: red }
+        .user { text-align: end; color: grey; }
+    </style>
+</head>
+
+<body class="small-container" style="margin-top: 50px;">
+<div id='app'>
+
+    <form class="user" @submit.prevent="login">
+        <div v-if="user">
+            <div>User: {{ user.id }}</div>
+            <div>Roles: {{ user.roles && user.roles.join(', ') }}</div>
+            <div>Tenant: {{ user.tenant }}</div>
+        </div>
+        <div v-else>
+            <input type="submit" value="Login" class="muted-button">
+        </div>
+    </form>
+
+    <h1> 🌌 Galactic Adventure - Spacefarers </h1>
+
+    <input type="text" placeholder="Search Spacefarers..." @input="search">
+
+    <table id='spacefarers' class="hovering">
+        <thead>
+            <th>Name</th>
+            <th>Rank</th>
+            <th>Department</th>
+        </thead>
+        <tr v-for="sf in list" :id="sf.ID" @click="inspect">
+            <td>{{ sf.Name }}</td>
+            <td>{{ sf.Rank }}</td>
+            <td>{{ sf.Department && sf.Department.name }}</td>
+        </tr>
+    </table>
+
+    <div v-if="spacefarer">
+        <h3>🚀 {{ spacefarer.Name }}</h3>
+        <p><b>Rank:</b> {{ spacefarer.Rank }}</p>
+        <p><b>Department:</b> {{ spacefarer.Department && spacefarer.Department.name }}</p>
+        <form @submit.prevent="embark" style="margin-top: 10px;">
+            <input type="submit" value="Embark on Adventure" class="muted-button">
+        </form>
+        <span class="succeeded">{{ successMessage }}</span>
+        <span class="failed">{{ errorMessage }}</span>
+    </div>
+    <div v-else>
+        ( click on a spacefarer to see details... )
+    </div>
+
+</div>
+</body>
+
+<script src="app.js"></script>
+</html>

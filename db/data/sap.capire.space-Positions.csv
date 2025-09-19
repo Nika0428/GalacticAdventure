@@ -1,0 +1,7 @@
+code,name,descr
+CD,Cadet,Newly recruited spacefarer undergoing training,EXPL
+OF,Officer,Responsible for leading missions and teams,CMD
+CP,Captain,Commands a starship and its crew,CMD
+AD,Admiral,Oversees multiple fleets and strategic operations,CMD
+EN,Engineer,Maintains starships and advanced technology systems,ENG
+MD,Medic,Provides medical care and research for the crew,MED

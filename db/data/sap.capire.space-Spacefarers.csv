@@ -1,0 +1,7 @@
+ID,name,species,homeworld,originPlanet,stardustCollection,wormholeNavigationSkill,spacesuitColor_code,allegiance_code,lightsaberColor_code,forceAffinity_code,rank_code,armorType,droidCompanion,lineage,midiChlorianCount,forcePowerSpecialty_code,starfighterKills_code,darkSideTemptationLevel_code,diplomacyRating_code,department_code,position_code,createdAt,createdBy,modifiedAt,modifiedBy
+b10e8400-e29b-41d4-a716-446655441000,Luke Skywalker,Human,Tatooine,Tatooine,500,85,B,RA,B,J,KN,None,R2-D2,Anakin Skywalker,15000,MT,DR3,DS2,DR4,EXPL,CD,2025-09-01T10:00:00Z,admin,2025-09-01T10:00:00Z,admin
+b20e8400-e29b-41d4-a716-446655441111,Leia Organa,Human,Alderaan,Alderaan,450,90,R,RA,None,J,KN,None,None,Organa,12000,None,DR2,DS1,DR4,CMD,OF,2025-09-01T10:05:00Z,admin,2025-09-01T10:05:00Z,admin
+b30e8400-e29b-41d4-a716-446655441222,Chewbacca,Wookiee,Kashyyyk,Kashyyyk,600,70,G,RA,None,NE,WW,Armor,None,None,0,None,DR3,DS1,DR3,SEC,EN,2025-09-01T10:10:00Z,admin,2025-09-01T10:10:00Z,admin
+b40e8400-e29b-41d4-a716-446655441333,Han Solo,Human,Corellia,Corellia,350,80,B,RA,None,NE,BH,None,None,None,0,None,DR4,DS1,DR2,TRD,CP,2025-09-01T10:15:00Z,admin,2025-09-01T10:15:00Z,admin
+b50e8400-e29b-41d4-a716-446655441444,Obi-Wan Kenobi,Human,Stewjon,Stewjon,700,95,S,RA,B,LS,MS,None,R2-D2,Unknown,17000,FP,DR4,DS1,DR4,SCI,AD,2025-09-01T10:20:00Z,admin,2025-09-01T10:20:00Z,admin
+b60e8400-e29b-41d4-a716-446655441555,Darth Vader,Human,Tatooine,Tatooine,650,88,R,SE,R,DS,SL,Armor,None,Anakin Skywalker,20000,FL,DR5,DS4,DR2,CMD,AD,2025-09-01T10:25:00Z,admin,2025-09-01T10:25:00Z,admin

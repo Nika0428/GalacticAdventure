@@ -1,0 +1,7 @@
+code,name,descr
+SK0,None,No confirmed starfighter kills
+SK1,Novice,1–10 confirmed starfighter kills
+SK2,Intermediate,11–50 confirmed starfighter kills
+SK3,Advanced,51–200 confirmed starfighter kills
+SK4,Expert,201–500 confirmed starfighter kills
+SK5,Ace,Over 500 confirmed starfighter kills

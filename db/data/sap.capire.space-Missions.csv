@@ -1,0 +1,7 @@
+ID,spacefarer_ID,title,location,outcome,date,createdAt,createdBy,modifiedAt,modifiedBy
+e7d6c1f0-4f5a-4b7c-8f29-1d6e2fbbf001,b10e8400-e29b-41d4-a716-446655441000,Rescue Operation,Tatooine,Success,2025-09-05T08:00:00Z,2025-09-01T10:00:00Z,admin,2025-09-01T10:00:00Z,admin
+f1a2d3c4-5b6e-7f89-0a12-3b4c5d6e7f11,b20e8400-e29b-41d4-a716-446655441111,Defend Alderaan,Alderaan,Success,2025-09-06T09:00:00Z,2025-09-02T11:00:00Z,admin,2025-09-02T11:00:00Z,admin
+a3b4c5d6-7e8f-9012-3456-7890abcdef22,b30e8400-e29b-41d4-a716-446655441222,Escort Mission,Kashyyyk,Success,2025-09-07T10:00:00Z,2025-09-03T09:30:00Z,admin,2025-09-03T09:30:00Z,admin
+b4c5d6e7-8f90-1234-5678-90abcdef333,b40e8400-e29b-41d4-a716-446655441333,Smuggling Run,Corellia,Success,2025-09-08T11:00:00Z,2025-09-04T12:15:00Z,admin,2025-09-04T12:15:00Z,admin
+c5d6e7f8-9012-3456-7890-abcdef44444,b50e8400-e29b-41d4-a716-446655441444,Secret Negotiation,Stewjon,Success,2025-09-09T12:00:00Z,2025-09-05T14:00:00Z,admin,2025-09-05T14:00:00Z,admin
+d6e7f890-1234-5678-90ab-cdef5555555,b60e8400-e29b-41d4-a716-446655441555,Dark Side Mission,Tatooine,Failed,2025-09-10T13:00:00Z,2025-09-06T13:45:00Z,admin,2025-09-06T13:45:00Z,admin
